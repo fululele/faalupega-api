@@ -4,6 +4,7 @@ import { AuthModule } from "./auth/auth.module";
 import { DatabaseModule } from "./database/database.module";
 import { UserModule } from "./user/user.module";
 import { MongoModule } from "./mongo/mongo.module";
+import { DocumentsModule } from "./documents/documents.module";
 
 @Module({
   imports: [
@@ -15,6 +16,7 @@ import { MongoModule } from "./mongo/mongo.module";
     }),
     DatabaseModule,
     MongoModule,
+    DocumentsModule,
     UserModule,
     AuthModule,
   ],
